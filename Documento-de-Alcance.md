@@ -43,5 +43,7 @@ En este momento se encuentran listas las funcionalidades de:
 - **Encuestas(RF02):** Si se solicita la asistencia comercial virtual, debe ofrecerse una encuesta luego de finalizada la sesión de video llamada para evaluar la calidad y utilidad del servicio.
 - **Reinicio de Catalogo(RF06):** La aplicación de catalogo debe reiniciarse automáticamente de existir un tiempo de inactividad, es decir, que no exista ningún cliente utilizando el dispositivo.
 - **Requerimiento Backoffice (RF10):** Debe existir un portal web o aplicación de backend, al que llamaremos backoffice a ser usado por el asistente comercial y administradores del sistema.
+- **Administrador de catálogo (RF17):** La plataforma debe contar con un administrador de catálogo donde puedan ser editados los dispositivos, sus   características técnicas y comerciales. Debe ofrecerse un mecanismo para carga masiva de información (CSV).
+
 
 
