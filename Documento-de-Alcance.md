@@ -12,24 +12,24 @@ Dentro de la cuarta semana se estipuló tener completas las funcionalidades de a
 
 |Semana	|1	|2	|3	|4	|5	|6	|7      |
 | ----- | -----:| -----:| -----:| -----:| -----:| -----:| -----:|
-Autenticacion	|X						
-Aplicación catálogo 	|X						
-Videochat		||X|	X				
-Encuesta		||||||				X	
-Mensaje de ejecutivos ocupados	||||			X			
-Información de dispositivo	|X						
-Origen información de dispositivo			|||X				
-Reinicio de catálogo					||||||	X	
-Estado en espera				||||X			
-Requerimiento de backoffice	|X	|X					
-Objetivos de gestión			|||X				
-Categorías puntos ventas				||||X			
-Alerta de espera para supervisor				||||X			
-Concurrencia asistentes					|||||X		
-Métricas y reportes					|||||X		
-Administrador de catálogo						||||||X	
-Estado de dispositivos							||||||X
-Gestión de usuarios				||||X			
+Autenticacion	|X|||||||						
+Aplicación catálogo 	|X|||||||						
+Videochat		||X|	X|||||				
+Encuesta		||||||				X||	
+Mensaje de ejecutivos ocupados	||||			X||||			
+Información de dispositivo	|X|||||||						
+Origen información de dispositivo			|||X|||||				
+Reinicio de catálogo					||||||	X||	
+Estado en espera				||||X||||			
+Requerimiento de backoffice	|X	|X||||||					
+Objetivos de gestión			|||X|||||				
+Categorías puntos ventas				||||X||||			
+Alerta de espera para supervisor				||||X||||			
+Concurrencia asistentes					|||||X|||		
+Métricas y reportes					|||||X|||		
+Administrador de catálogo						||||||X||
+Estado de dispositivos							||||||X||
+Gestión de usuarios				||||X||||			
 
 
 Sin embargo, el flujo de desarrollo de las diferentes funcionalidades nos hizo modificar la planificación anteriormente descrita, por lo que  se sacaron algunas funcionalidades de dicha lista y se reemplazaron por otros diferentes.
