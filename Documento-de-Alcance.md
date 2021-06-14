@@ -28,7 +28,7 @@ Alerta de espera para supervisor				||||X||||
 Concurrencia asistentes					|||||X|||		
 Métricas y reportes					|||||X|||		
 Administrador de catálogo						||||||X||
-Estado de dispositivos							||||||X||
+Estado de dispositivos							|||||||X|
 Gestión de usuarios				||||X||||			
 
 
@@ -54,25 +54,25 @@ En este momento se encuentran listas las funcionalidades de:
 Es decir, se desarrollaron 9 funcionalidades, de las cuales 6 estaban estipuladas para la primeras 4 semanas de desarrollo, mientras que se postergaron 5 funcionalidades también estipuladas para este periodo, y en su defecto se introdujeron 3 funcionalidades que estaban planificadas para etapas más avanzadas del desarrollo. Esto significa que en términos de planificación se cumplió con un 54% de las actividades estipuladas, y se postergó el 46% restante, y se reemplazó por 3 features, correspondientes a el 27,3% del total esperado. En resumen, se desarrollaron 9 de 11 features, lo cual equivale a un 82% del alcance esperado.
 
 ### Nueva Planificación
-
+En vista de los cambios hechos en la planificación ya descritos anteriormente, se adjunta la nueva planificación seguir durante este proyecto, en la cual se encuentran marcadas las funcionalidades que se desarrollaron según su planificación (✅), aquellas que fueron adelantadas (☑️, ⬅️), y aquellas que fueron postergadas (➡️, `X`). Como se puede observar, los cambios en la planificación no afectan la fecha de entrega.
 |Semana	|1	|2	|3	|4	|5	|6	|7      |
 | ----- | -----:| -----:| -----:| -----:| -----:| -----:| -----:|
-Autenticacion	|X|||||||						
-Aplicación catálogo 	|X|||||||						
-Videochat		||X|	X|||||				
-Encuesta		||||||				X||	
-Mensaje de ejecutivos ocupados	||||			X||||			
-Información de dispositivo	|X|||||||						
-Origen información de dispositivo			|||X|||||				
-Reinicio de catálogo					||||||	X||	
-Estado en espera				||||X||||			
-Requerimiento de backoffice	|X	|X||||||					
-Objetivos de gestión			|||X|||||				
-Categorías puntos ventas				||||X||||			
-Alerta de espera para supervisor				||||X||||			
+Autenticacion	|✅|||||||						
+Aplicación catálogo 	|✅|||||||						
+Videochat		||✅|	✅|||||				
+Encuesta		||||☑️||				⬅️||	
+Mensaje de ejecutivos ocupados	||||			➡️||X||			
+Información de dispositivo	|✅|||||||						
+Origen información de dispositivo			|||➡️|||X||				
+Reinicio de catálogo					|||☑️|||	⬅️||	
+Estado en espera				||||✅||||			
+Requerimiento de backoffice	|✅	|✅||||||					
+Objetivos de gestión			|||➡️|||X||				
+Categorías puntos ventas				||||➡️|||X|			
+Alerta de espera para supervisor				||||➡️|X|||			
 Concurrencia asistentes					|||||X|||		
 Métricas y reportes					|||||X|||		
-Administrador de catálogo						||||||X||
-Estado de dispositivos							||||||X||
-Gestión de usuarios				||||X||||
+Administrador de catálogo						|||☑️|||⬅️||
+Estado de dispositivos							|||||||X|
+Gestión de usuarios				||||➡️|||X|
 
